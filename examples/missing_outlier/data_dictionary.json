@@ -1,0 +1,41 @@
+{
+  "fields": [
+    {
+      "name": "subject_id",
+      "description": "subject identifier",
+      "type": "string"
+    },
+    {
+      "name": "treatment",
+      "description": "treatment arm",
+      "type": "string"
+    },
+    {
+      "name": "biomarker",
+      "unit": "ng/mL",
+      "description": "serum biomarker",
+      "type": "numeric"
+    },
+    {
+      "name": "age",
+      "unit": "years",
+      "description": "age at visit",
+      "type": "numeric"
+    },
+    {
+      "name": "sex",
+      "description": "recorded sex",
+      "type": "string"
+    },
+    {
+      "name": "visit_date",
+      "description": "visit date (ISO)",
+      "type": "date"
+    },
+    {
+      "name": "lab_note",
+      "description": "free-text lab note",
+      "type": "string"
+    }
+  ]
+}

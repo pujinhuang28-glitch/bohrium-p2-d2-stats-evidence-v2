@@ -1,0 +1,28 @@
+{
+  "case_id": "selftest-boundary",
+  "task": "Compare score across batch; small n and ties; report limits.",
+  "output_contract": {
+    "statistics": {
+      "type": "object"
+    },
+    "inference": {
+      "type": "object"
+    },
+    "effect_sizes": {
+      "type": "object"
+    },
+    "figures": {
+      "type": "array"
+    },
+    "status": {
+      "type": "string"
+    },
+    "limitations": {
+      "type": "array"
+    }
+  },
+  "units": {
+    "score": "points",
+    "const_sensor": "V"
+  }
+}

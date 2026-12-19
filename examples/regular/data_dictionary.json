@@ -1,0 +1,37 @@
+{
+  "fields": [
+    {
+      "name": "subject_id",
+      "description": "subject identifier",
+      "type": "string"
+    },
+    {
+      "name": "group",
+      "description": "experimental group",
+      "type": "string"
+    },
+    {
+      "name": "response",
+      "unit": "mg/L",
+      "description": "primary response",
+      "type": "numeric"
+    },
+    {
+      "name": "covariate",
+      "unit": "AU",
+      "description": "baseline covariate",
+      "type": "numeric"
+    },
+    {
+      "name": "secondary",
+      "unit": "%",
+      "description": "secondary outcome",
+      "type": "numeric"
+    },
+    {
+      "name": "site",
+      "description": "recruitment site",
+      "type": "string"
+    }
+  ]
+}

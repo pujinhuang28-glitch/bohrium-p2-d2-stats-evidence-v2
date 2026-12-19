@@ -1,0 +1,21 @@
+{
+  "fields": [
+    {
+      "name": "subject_id",
+      "description": "subject identifier",
+      "type": "string"
+    },
+    {
+      "name": "pre",
+      "unit": "mg/L",
+      "description": "before intervention",
+      "type": "numeric"
+    },
+    {
+      "name": "post",
+      "unit": "mg/L",
+      "description": "after intervention",
+      "type": "numeric"
+    }
+  ]
+}

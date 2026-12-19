@@ -1,0 +1,28 @@
+{
+  "case_id": "selftest-paired",
+  "task": "Compare pre and post in a paired design; effect size and 95% CI.",
+  "output_contract": {
+    "statistics": {
+      "type": "object"
+    },
+    "inference": {
+      "type": "object"
+    },
+    "effect_sizes": {
+      "type": "object"
+    },
+    "figures": {
+      "type": "array"
+    },
+    "status": {
+      "type": "string"
+    },
+    "uncertainty": {
+      "type": "array"
+    }
+  },
+  "units": {
+    "pre": "mg/L",
+    "post": "mg/L"
+  }
+}

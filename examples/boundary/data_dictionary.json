@@ -1,0 +1,31 @@
+{
+  "fields": [
+    {
+      "name": "record_id",
+      "description": "record identifier",
+      "type": "string"
+    },
+    {
+      "name": "batch",
+      "description": "batch label",
+      "type": "string"
+    },
+    {
+      "name": "score",
+      "unit": "points",
+      "description": "ordinal-like score",
+      "type": "numeric"
+    },
+    {
+      "name": "const_sensor",
+      "unit": "V",
+      "description": "constant sensor reading",
+      "type": "numeric"
+    },
+    {
+      "name": "note",
+      "description": "free-text note (not analyzed)",
+      "type": "string"
+    }
+  ]
+}

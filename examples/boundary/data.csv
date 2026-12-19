@@ -1,0 +1,19 @@
+record_id,batch,score,const_sensor,note
+B01,Batch_A,1,1.25,small sample
+B02,Batch_A,1,1.25,
+B03,Batch_A,2,1.25,
+B04,Batch_A,2,1.25,
+B05,Batch_A,3,1.25,
+B06,Batch_B,2,1.25,small sample
+B07,Batch_B,2,1.25,
+B08,Batch_B,3,1.25,
+B09,Batch_B,3,1.25,
+B10,Batch_B,4,1.25,
+B11,Batch_B,5,1.25,
+B12,Batch_C,4,1.25,small sample
+B13,Batch_C,5,1.25,
+B14,Batch_C,5,1.25,
+B15,Batch_C,6,1.25,
+B16,Batch_C,6,1.25,
+B17,Batch_C,7,1.25,
+B18,Batch_C,8,1.25,

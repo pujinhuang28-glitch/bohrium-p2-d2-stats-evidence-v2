@@ -1,0 +1,47 @@
+{
+  "case_id": "selftest-regular",
+  "task": "Compare response across group; effect size and 95% CI; Holm pairwise; data quality.",
+  "output_contract": {
+    "cleaned_data": {
+      "type": "string"
+    },
+    "descriptive_statistics": {
+      "type": "object"
+    },
+    "assumptions": {
+      "type": "object"
+    },
+    "inference": {
+      "type": "object"
+    },
+    "effect_sizes": {
+      "type": "object"
+    },
+    "confidence_intervals": {
+      "type": "object"
+    },
+    "figures": {
+      "type": "array"
+    },
+    "code": {
+      "type": "array"
+    },
+    "report": {
+      "type": "string"
+    },
+    "data_quality": {
+      "type": "object"
+    },
+    "uncertainty": {
+      "type": "array"
+    },
+    "status": {
+      "type": "string"
+    }
+  },
+  "units": {
+    "response": "mg/L",
+    "covariate": "AU",
+    "secondary": "%"
+  }
+}

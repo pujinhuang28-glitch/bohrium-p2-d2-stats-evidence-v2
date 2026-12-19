@@ -1,0 +1,75 @@
+{
+  "case_id": "selftest-missing-outlier",
+  "task": "Compare biomarker across treatment; missing, duplicate, outlier; effect size and CI.",
+  "output_contract": {
+    "cleaned_data": {
+      "type": "string"
+    },
+    "descriptive_statistics": {
+      "type": "object"
+    },
+    "assumptions": {
+      "type": "object"
+    },
+    "inference": {
+      "type": "object"
+    },
+    "effect_sizes": {
+      "type": "object"
+    },
+    "confidence_intervals": {
+      "type": "object"
+    },
+    "figures": {
+      "type": "array"
+    },
+    "report": {
+      "type": "string"
+    },
+    "data_quality": {
+      "type": "object"
+    },
+    "database_fields": {
+      "type": "array"
+    },
+    "uncertainty": {
+      "type": "array"
+    },
+    "status": {
+      "type": "string"
+    }
+  },
+  "units": {
+    "biomarker": "ng/mL",
+    "age": "years"
+  },
+  "data_dictionary": [
+    {
+      "name": "biomarker",
+      "unit": "ng/mL",
+      "description": "serum biomarker",
+      "type": "numeric"
+    },
+    {
+      "name": "age",
+      "unit": "years",
+      "description": "age at visit",
+      "type": "numeric"
+    },
+    {
+      "name": "sex",
+      "description": "recorded sex",
+      "type": "string"
+    },
+    {
+      "name": "treatment",
+      "description": "treatment arm",
+      "type": "string"
+    },
+    {
+      "name": "visit_date",
+      "description": "visit date (ISO)",
+      "type": "date"
+    }
+  ]
+}
